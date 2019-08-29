@@ -43,20 +43,22 @@ If the content is not in a JSON file you will need to do the following:
 
 1. Take the RAW file and encode it.
 2. Copy and past the encoded copy into a JSON file as such 
-{
-	"resourceType": "Library",
-	"id": "ID NAME HERE",
-	"name": "NAME HERE",
-	"version": "3.0.0",
-	"content": [
+
+'{
+ 	"resourceType": "Library",
+	"id": "library-NAME",
+ 	"name": "NAME HERE",
+	"version": "X.X.X", 
+ 	"content": [
 		{
-			"contentType":"text/cql",
-			"data": "PLACE ENCODED DATA HERE"
+ 			"contentType":"text/cql",
+			"data": "ENCODED DATA HERE"
 		}	
 	]
-}
+}'
 
 3. Place in API and run the following Request URL: 
+
 `PUT: http://localhost:8080/cqf-ruler/baseDstu3/Library/id`
 
 ## **How to post Measure Content for CMS130:**
