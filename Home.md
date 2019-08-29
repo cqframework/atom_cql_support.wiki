@@ -28,15 +28,17 @@ You first will need to get the measures JSON file:
 
 [measure-exm130-FHIR.json](https://github.com/DBCG/connectathon/blob/master/resources/fhir3/measure/measure-exm130-FHIR.json)
 
-Also, you will need the CMS Bundle for the additional Content: 
-
-[all-cms-cqm-bundle.json](https://github.com/DBCG/connectathon/blob/master/bundles/all-cms-cqm-bundle.json)
-
 Once you have that, copy and paste it into your API then run the following request URl,
 
 `PUT: http://localhost:8080/cqf-ruler/baseDstu3/Measure/measure-exm130-FHIR3`
 
+Also, you will need the CMS Bundle for the additional Content: 
 
+[all-cms-cqm-bundle.json](https://github.com/DBCG/connectathon/blob/master/bundles/all-cms-cqm-bundle.json)
+
+Once you have that, copy and paste the RAW file into the API and run this request URL: 
+
+`Put: http://localhost:8080/cqf-ruler/baseDstu3/`
 
 ## **How to post Library Content for CMS130:**
 
